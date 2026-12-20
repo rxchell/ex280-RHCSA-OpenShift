@@ -32,6 +32,15 @@ chmod +x ~/ex280-crc/*.sh                                      # wherever you sa
 ```
 First run pulls one UBI image, so give it a few minutes before checking pods.
 
+### Ubuntu in Windows laptop
+- `wsl --install`
+- `sudo apt update`
+- `sudo apt install apache2-utils`
+- `cd /mnt/c/Users/P..`
+
+Subsequent logins into Ubuntu 
+- `wsl -d Ubuntu`
+
 ## 3. Translate the exam names to CRC
 | Exam | CRC |
 |---|---|
