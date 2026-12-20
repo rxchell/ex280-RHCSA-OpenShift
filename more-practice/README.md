@@ -1,0 +1,16 @@
+- HTPasswd (add a user, change a password, delete a user completely)
+- oc get route -A with jsonpath and custom-columns
+- cron jobs and jobs
+- network policies
+- Helm
+- templates (both oc process and the project request template)
+- Kustomize overlays
+- Ingress turning into a route
+- re-encrypt and passthrough routes using service-CA certificates
+- LoadBalancer service for a TCP app
+- cluster resource quota
+- installing and uninstalling an operator
+- giving a service account access to the API with a Role
+- three-fault troubleshooting task
+- pinning an image by digest, plus probes
+- ConfigMap and Secret volumes
